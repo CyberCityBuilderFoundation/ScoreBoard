@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    background-image: linear-gradient(orangered, white);
+    background-size: cover;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.score {
+    text-align: center;
+  color: black;
+  font-size: 500%;
+  margin: 0;
+  background-color: ;
+}
+
+.scorechanger {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 40px;
+}
+
+button {
+        border: 1px solid black;
+        padding: 5px 10px;
+        margin: 0 2px;
+        color: whitesmoke;
+        text-shadow: 0 0 5px orangered;
+        background-color: black;
+        border-radius: 10px;
+}
+
+#resetBtn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+
+
+
+
